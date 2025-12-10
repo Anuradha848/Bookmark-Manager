@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bookmark Manager</h1>
+        <div class="add-bookmark-form">
+            <h2>Add New Bookmark</h2>
+            <form id="form-container">
+                <div class="form-group">
+                    <label for="title">Website Title:</label> 
+                    <input type="text" id="title" placeholder="Enter Website Title">
+                </div>
+                <div class="form-group">
+                    <label for="url">Website URL:</label>
+                    <input type="url" id="url" placeholder="https://example.com">
+                </div>
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option>Work</option>
+                        <option>Study</option>
+                        <option>Entertainment</option>
+                        <option>personal</option>
+                    </select>
+                </div>
+                <button type="submit">Add Bookmark</button>
+            </form>
+        </div>
+        <div class="filter-section">
+            <h2>Filter-Bookmarks</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Work">Work</button>
+                <button class="filter-btn" data-filter="Study">Study</button>
+                <button class="filter-btn" data-filter="Entertainment">Entertainment</button>
+        </div>
+    </div>
+    <div class="bookmarks-container">
+        <h2>Your Bookmaks</h2>
+        <div id="bookmark-list">
+            <!-- <div class="bookmark-item">
+                 <div class="bookmark-info">
+                    <h3>Ikigai</h3>
+                    <a href="https://en.wikipedia.org/Wiki/Ikigai" class="bookmark-link" target="_blank">
+                        https://en.wikipedia.org/Wiki/Ikigai</a>
+                        <div class="bookmark-category">Work</div>
+                </div>
+                <button class="delete-btn">Delete</button>
+            </div> 
+            <div class="bookmark-item">
+                 <div class="bookmark-info">
+                    <h3>Atomic Habits</h3>
+                    <a href="https://en.wikipedia.org/Wiki/Ikigai" class="bookmark-link" target="_blank">
+                        https://en.wikipedia.org/Wiki/Ikigai</a>
+                        <div class="bookmark-category">Personal</div>
+                </div>
+                <button class="delete-btn">Delete</button>
+            </div> -->
+        </div>
+    </div>    
+    <script src="script.js"></script>
+</body>
+</html>
